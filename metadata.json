@@ -1,0 +1,6 @@
+{
+  "name": "Concrete Quantity Calculator",
+  "description": "A web application to calculate quantities for concrete structural elements. Users can add different types of elements, specify their dimensions, and get a centralized report of total volumes, formwork, and reinforcement needed.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
